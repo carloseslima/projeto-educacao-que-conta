@@ -1,4 +1,19 @@
+:root {
+  --cor-primaria: #144a92;
+  --cor-secundaria: #db1e1a;
+  --cor-terciaria: #0e8b32;
+  --cor-cinza1: #484848;
+}
+
 *{
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
+  font-family: "Vollkorn", serif;
+}
+body{
+  background:
+    url("bg1.png") left top / 120px auto no-repeat fixed,
+    url("bg2.png") right top / 120px auto no-repeat fixed,
+    url("bg3.png") left bottom / 120px auto no-repeat fixed,
+    url("bg4.png") right bottom / 120px auto no-repeat fixed;
 }

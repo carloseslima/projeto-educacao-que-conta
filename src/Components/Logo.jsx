@@ -4,7 +4,7 @@ const Logo = () => {
     return (
         <>
             <h1 className="logo">
-                <Link to={"/"}><img src="./educacao-que-conta.webp" alt="Educação que conta" /></Link>
+                <Link to={"/"}><img src="./favicon.png" alt="Educação que conta" /></Link>
                 </h1>
         </>
     );

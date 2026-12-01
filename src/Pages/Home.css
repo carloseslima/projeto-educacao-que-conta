@@ -1,0 +1,23 @@
+.img-pag{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.img-pag h2{
+    font-weight: 100;
+    font-size: 18px;
+    color: var(--cor-cinza1);
+}
+
+.img-pag img{
+    width: 400px;
+    max-width: 300px;
+}
+
+.img-pag h3{
+    font-weight: 100;
+    color: var(--cor-primaria);
+    text-align: center;
+}

@@ -1,0 +1,23 @@
+.title-pag{
+    text-transform: uppercase;
+    margin-top: 50px;
+    text-shadow: 1px 1px 2px white;
+    font-size: 32px;
+}
+.title-pag-1{
+    color: var(--cor-primaria);
+}
+.title-pag-2{
+    color: var(--cor-secundaria);
+}
+.title-pag-3{
+    color: var(--cor-terciaria);
+}
+
+.paragrafo{
+    color: var(--cor-primaria);
+    text-align: justify;
+    margin-top: 50px;
+    text-shadow: 1px 1px 2px white;
+    font-size: 18px;
+}

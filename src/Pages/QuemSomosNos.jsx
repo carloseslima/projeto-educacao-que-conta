@@ -1,12 +1,13 @@
 import Header from "../Components/Header";
+import './QuemSomosNos.css';
 
 
 const QuemSomosNos = () => {
     return (
-        <>
+        <div className="container">
             <Header />
-            <h1>Quem Somos Nós</h1>
-            <p>O projeto "Educação que Conta: O Papel dos Números na Formação
+            <h1 className="title-pag"><span className="title-pag-1">Quem</span> <span className="title-pag-2">Somos</span> <span className="title-pag-3">Nós</span></h1>
+            <p className="paragrafo">O projeto "Educação que Conta: O Papel dos Números na Formação
 Cidadã", desenvolvido na Escola Estadual de Ensino Médio em Tempo
 Integral Padre José Alves de Macêdo, localizada no município de Icó, Ceará,
 investiga como a educação matemática contribui para a formação de
@@ -20,7 +21,7 @@ análise documental, aplicação de questionários, entrevistas e produção de
 materiais educativos. Com isso, espera-se fortalecer o pensamento crítico
 e evidenciar a importância da matemática como instrumento para a
 compreensão da realidade e a participação responsável na sociedade.</p>
-        </>
+        </div>
     );
 }
  
