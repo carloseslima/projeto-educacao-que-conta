@@ -1,0 +1,13 @@
+.header{
+    background-color: yellow;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    display: flex;
+    padding: 10px;
+} & img{
+    width: 120px;
+}

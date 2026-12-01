@@ -2,10 +2,10 @@ import { Link } from "react-router-dom";
 
 const Menu = () => {
     return (
-        <>
+        <nav>
             <Link to={"/"}>Home</Link>
-            <Link to={"/pagina2"}>Pagina 2</Link>
-        </>
+            <Link to={"/quem-somos-nos"}>Quem Somos Nós</Link>
+        </nav>
 
 
 
