@@ -1,12 +1,14 @@
 import Header from "../Components/Header";
-import './QuemSomosNos.css';
+import './OQueVeremosPorAqui.css';
 
 
-const QuemSomosNos = () => {
+const OQueVeremosPorAqui = () => {
     return (
         <div className="container">
             <Header />
-            <h1 className="title-pag"><span className="title-pag-1">Quem</span> <span className="title-pag-2">Somos</span> <span className="title-pag-3">Nós</span></h1>
+            <h1 className="title-pag"><span className="title-pag-1">O Que</span> <span className="title-pag-2">Veremos</span> <span className="title-pag-3">Por Aqui</span></h1>
+            <h2>Esperamos que vocês gostem e aproveitem tudo o
+que preparamos. Vamos começar?</h2>
             <p className="paragrafo">O projeto "Educação que Conta: O Papel dos Números na Formação
 Cidadã", desenvolvido na Escola Estadual de Ensino Médio em Tempo
 Integral Padre José Alves de Macêdo, localizada no município de Icó, Ceará,
@@ -25,4 +27,4 @@ compreensão da realidade e a participação responsável na sociedade.</p>
     );
 }
  
-export default QuemSomosNos;
+export default OQueVeremosPorAqui;

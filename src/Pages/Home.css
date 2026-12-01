@@ -21,3 +21,8 @@
     color: var(--cor-primaria);
     text-align: center;
 }
+
+#equipe{
+    width: 100%;
+    margin-top: 100px;
+}

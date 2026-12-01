@@ -4,7 +4,7 @@ const Menu = () => {
     return (
         <nav className="menu">
             <Link to={"/"}>Home</Link>
-            <Link to={"/quem-somos-nos"}>Quem Somos Nós</Link>
+            <Link to={"/o-que-veremos-por-aqui"}>O Que Veremos Por Aqui</Link>
         </nav>
 
 

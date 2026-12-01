@@ -1,4 +1,5 @@
 import Header from "../Components/Header";
+import Footer from "./Footer";
 import './Home.css';
 
 const Home = () => {
@@ -28,8 +29,8 @@ const Home = () => {
                 materiais educativos. Com isso, espera-se fortalecer o pensamento crítico
                 e evidenciar a importância da matemática como instrumento para a
                 compreensão da realidade e a participação responsável na sociedade.</p>
-
-
+            <img id="equipe" src="./equipe.jpeg" alt="" />
+            <Footer />
         </div>
     );
 }
