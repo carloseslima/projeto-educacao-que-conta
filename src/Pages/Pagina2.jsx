@@ -4,6 +4,7 @@ const Pagina2 = () => {
     return (
         <>
             <Header />
+            <h1>Página 2</h1>
         </>
     );
 }
