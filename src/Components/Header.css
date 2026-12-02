@@ -4,20 +4,9 @@
     justify-content: space-between;
     padding: 20px 0;
 }
-.menu{
-    display: flex;
-    gap: 10px;
-}
-.menu a{
-    text-decoration: none;
-    font-weight: 600;
-    color: var(--cor-primaria);
-    text-shadow: 1px 1px 2px white;
-    font-size: 18px;
-}
-.menu a:hover{
-    color: var(--cor-secundaria);
-}
+
+
+
 
 .logo{
     display: flex;
@@ -25,15 +14,4 @@
         width: 100px;
     }
     
-}
-
-@media (max-width: 700px) {
-    .header{
-        background-color: red;
-        flex-direction: column;
-    }
-    .menu{
-        display: none;
-    }
-
 }

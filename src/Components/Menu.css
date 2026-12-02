@@ -1,0 +1,107 @@
+/* Estilos Base (Desktop - acima de 700px) */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: relative;
+}
+
+
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: var(--cor-primaria);
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+  background-color: white;
+}
+
+.nav-links a:hover {
+  color: var(--cor-secundaria);
+}
+
+/* Esconde o botão toggle em telas maiores que 700px */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Ícone Hambúrguer em CSS puro */
+.hamburger,
+.hamburger::before,
+.hamburger::after {
+  content: '';
+  display: block;
+  background-color: var(--cor-primaria);
+  height: 3px;
+  width: 25px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.hamburger::before {
+  transform: translateY(-8px);
+}
+
+.hamburger::after {
+  transform: translateY(5px);
+}
+
+/* Animação para virar um "X" quando aberto */
+.hamburger.open {
+  background-color: transparent;
+}
+
+.hamburger.open::before {
+  transform: rotate(45deg);
+}
+
+.hamburger.open::after {
+  transform: rotate(-45deg) translate(2px, -2px);
+}
+
+/* =========================================
+   Regra para telas de até 700px de largura
+   ========================================= */
+@media (max-width: 700px) {
+  .menu-toggle {
+    display: block; /* Exibe o botão */
+  }
+
+  .nav-links {
+    display: none; /* Esconde o menu tradicional por padrão */
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 1rem 0;
+    gap: 0;
+    
+  }
+
+  .nav-links a {
+    padding: 1rem;
+    text-align: center;
+    width: 100%;
+    border-top: 1px solid var(--cor-primaria);
+    font-size: 1.2rem;
+  }
+
+  /* Exibe o menu vertical quando o estado isOpen for true */
+  .nav-links.active {
+    display: flex;
+  }
+
+  
+
+  
+}
