@@ -7,7 +7,7 @@
 
 @font-face {
   font-family: "recoleta-alt-regular";
-  src: url("./recoleta-alt-regular.otf") format("truetype");
+  src: url("/recoleta-alt-regular.otf") format("truetype");
 }
 
 *{
@@ -21,8 +21,8 @@ body{
    background-size: 190%; */
   
   background:
-    url("bg1.png") left top / 20% auto no-repeat fixed,
-    url("bg2.png") right top / 20% auto no-repeat fixed,
-    url("bg3.png") left bottom / 20% auto no-repeat fixed,
-    url("bg4.png") right bottom / 20% auto no-repeat fixed;
+    url("/bg1.png") left top / 20% auto no-repeat fixed,
+    url("/bg2.png") right top / 20% auto no-repeat fixed,
+    url("/bg3.png") left bottom / 20% auto no-repeat fixed,
+    url("/bg4.png") right bottom / 20% auto no-repeat fixed;
 }

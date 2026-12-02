@@ -8,13 +8,16 @@ const Home = () => {
         <>
             <Header />
             <div className="container">
-                <div className="img-pag">
+                <div className="logo-projeto">
                     <h2>PROJETO</h2>
                     <img src="./educacao-que-conta.webp" alt="" />
                     <h3>O papel dos números na formação cidadã.</h3>
                 </div>
-
-
+                <img id="favicon" src="./favicon.png" alt="" />
+                <div className="meninas-home">
+                    <img src="./bea0.webp" alt="" />
+                    <img src="./bia0.webp" alt="" />
+                </div>
 
                 <h1 className="title-pag"><span className="title-pag-1">Quem</span> <span className="title-pag-2">Somos</span> <span className="title-pag-3">Nós</span></h1>
                 <p className="paragrafo">O projeto "Educação que Conta: O Papel dos Números na Formação

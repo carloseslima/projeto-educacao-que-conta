@@ -25,7 +25,16 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    width: 100%;
     & img{
         width: 50%;
     }
+}
+
+@media (max-width: 700px) {
+
+    .bia1 img, .bea1 img{
+        width: 40%
+    }
+    
 }
