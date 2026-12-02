@@ -3,7 +3,7 @@
     display: flex;
     overflow: hidden;
     background-color: red;
-    background: url('./texto-verde.webp') no-repeat 0 30% / 100%;
+    background: url('/texto-verde.webp') no-repeat 0 30% / 100%;
     & img{
         width: 50%;
         
@@ -15,7 +15,7 @@
     display: flex;
     overflow: hidden;
     justify-content: flex-end;
-    background: url('./texto-azul.webp') no-repeat 0 30% / 100%;
+    background: url('/texto-azul.webp') no-repeat 0 30% / 100%;
     & img{
         width: 50%;
     }
