@@ -1,13 +1,14 @@
+
 import React, { useState } from 'react';
+import { createPortal } from 'react-dom';
 import './Menu.css';
 import { Link } from 'react-router-dom';
 
 const Menu = () => {
-
     const [isOpen, setIsOpen] = useState(false);
 
     const toggleMenu = () => {
-        setIsOpen(!isOpen);
+        setIsOpen(prev => !prev);
     };
 
     const closeMenu = () => {
@@ -18,13 +19,12 @@ const Menu = () => {
         <>
             <header className="navbar">
 
-
-                {/* Botão Hambúrguer (visível apenas <= 700px) */}
+                {/* Botão Hambúrguer */}
                 <button
                     className="menu-toggle"
                     onClick={toggleMenu}
                     aria-expanded={isOpen}
-                    aria-label="Abrir menu de navegação"
+                    aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
                 >
                     <span className={`hamburger ${isOpen ? 'open' : ''}`}></span>
                 </button>
@@ -32,12 +32,23 @@ const Menu = () => {
                 {/* Lista de links */}
                 <nav className={`nav-links ${isOpen ? 'active' : ''}`}>
 
-                    <Link to="/" onClick={closeMenu}>Home</Link>
-                    <Link to="/o-que-veremos-por-aqui" onClick={closeMenu}>O que veremos por aqui</Link>
+                    <Link to="/" onClick={closeMenu}>
+                        Home
+                    </Link>
+
+                    <Link
+                        to="/o-que-veremos-por-aqui"
+                        onClick={closeMenu}
+                    >
+                        O que veremos por aqui
+                    </Link>
+
                 </nav>
             </header>
+
+            
         </>
     );
-}
+};
 
 export default Menu;

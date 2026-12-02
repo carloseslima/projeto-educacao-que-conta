@@ -1,17 +1,21 @@
-/* Estilos Base (Desktop - acima de 700px) */
+
+/* =========================================
+   ESTILOS BASE - DESKTOP
+   ========================================= */
+
 .navbar {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
-  padding: 1rem 2rem;
   position: relative;
+  width: 100%;
 }
-
-
 
 .nav-links {
   display: flex;
   gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .nav-links a {
@@ -19,22 +23,23 @@
   text-decoration: none;
   font-size: 1rem;
   transition: color 0.2s;
-  background-color: white;
+  font-family: "recoleta-alt-regular", sans-serif;
 }
 
 .nav-links a:hover {
   color: var(--cor-secundaria);
 }
 
-/* Esconde o botão toggle em telas maiores que 700px */
+/* Botão hambúrguer */
 .menu-toggle {
   display: none;
   background: none;
   border: none;
   cursor: pointer;
+  position: relative;
 }
 
-/* Ícone Hambúrguer em CSS puro */
+/* Ícone hambúrguer */
 .hamburger,
 .hamburger::before,
 .hamburger::after {
@@ -55,7 +60,7 @@
   transform: translateY(5px);
 }
 
-/* Animação para virar um "X" quando aberto */
+/* Animação para virar X */
 .hamburger.open {
   background-color: transparent;
 }
@@ -68,40 +73,66 @@
   transform: rotate(-45deg) translate(2px, -2px);
 }
 
+
+
+.navbar {
+  position: relative;
+}
+
+/* Botão hambúrguer */
+.menu-toggle {
+  position: relative;
+  z-index: 10000;
+}
+
+/* Menu acima do overlay */
+.nav-links {
+  position: absolute;
+}
+
+
+
 /* =========================================
-   Regra para telas de até 700px de largura
+   MENU RESPONSIVO - ATÉ 700PX
    ========================================= */
+
 @media (max-width: 700px) {
+
   .menu-toggle {
-    display: block; /* Exibe o botão */
+    display: block;
   }
 
+
   .nav-links {
-    display: none; /* Esconde o menu tradicional por padrão */
+    background-color: white;
+    display: none;
     flex-direction: column;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 1rem 0;
     gap: 0;
-    
+    position: absolute;
+    right: 0;
+    top: 50px;
+    width: 100%;
+    max-width: calc(100vw - 30px);
+    box-shadow: 1px 1px 4px #0000004b;
+    border-radius: 10px;
+    overflow: hidden;
   }
 
   .nav-links a {
-    padding: 1rem;
-    text-align: center;
-    width: 100%;
-    border-top: 1px solid var(--cor-primaria);
+    padding: 10px;
     font-size: 1.2rem;
+    text-align: right;
+    
   }
 
-  /* Exibe o menu vertical quando o estado isOpen for true */
+  .nav-links a:hover {
+    background-color: var(--cor-terciaria);
+    color: white;
+  }
+
+  /* Exibe o menu quando aberto */
   .nav-links.active {
     display: flex;
   }
 
-  
-
-  
 }

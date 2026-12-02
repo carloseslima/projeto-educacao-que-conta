@@ -6,8 +6,8 @@ import './Home.css';
 const Home = () => {
     return (
         <>
+            <Header />
             <div className="container">
-                <Header />
                 <div className="img-pag">
                     <h2>PROJETO</h2>
                     <img src="./educacao-que-conta.webp" alt="" />
@@ -31,7 +31,10 @@ const Home = () => {
                     materiais educativos. Com isso, espera-se fortalecer o pensamento crítico
                     e evidenciar a importância da matemática como instrumento para a
                     compreensão da realidade e a participação responsável na sociedade.</p>
-                <img id="equipe" src="./equipe.jpeg" alt="" />                
+                <div id="equipe">
+                    <img id="equipe-img" src="./equipe.webp" alt="" />
+                </div>
+                
             </div>
             <Footer />
         </>

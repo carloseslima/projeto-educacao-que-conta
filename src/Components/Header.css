@@ -2,16 +2,28 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 20px 0;
+    padding: 10px 10%;
+    background-color: rgba(255, 255, 255, 0.564);
+    backdrop-filter: blur(10px);
+    box-shadow: 1px 1px 25px #0000006f;
 }
-
-
 
 
 .logo{
     display: flex;
-    & img{
-        width: 100px;
+    margin: 0;
+    padding: 0;
+    & a{
+        display: flex;
+        & img{
+            width: 100px;
+        }
     }
-    
+}
+
+@media (max-width: 700px) {
+    .logo a img{
+        width: 50px;
+    }
+
 }

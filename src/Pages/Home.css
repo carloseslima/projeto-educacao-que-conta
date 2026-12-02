@@ -3,6 +3,7 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    margin-top: 20px;
 }
 
 .img-pag h2{
@@ -25,4 +26,14 @@
 #equipe{
     width: 100%;
     margin-top: 100px;
+    height: 50vh;
+    overflow: hidden;
+}
+
+#equipe-img{
+    width: 100%;
+}
+
+@media (max-width: 700px) {
+    
 }

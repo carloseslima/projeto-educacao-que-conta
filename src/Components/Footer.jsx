@@ -7,8 +7,9 @@ const Footer = () => {
             <div className="footer">
                 <div className="footer-1">
                     <div className="container-logo">
+                        <h2>Projeto</h2>
                         <img src="./educacao-que-conta.webp" alt="Logo" />
-                        <p>lorem ipsum dolor sit amet Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maxime debitis quasi voluptatem facilis mollitia, sunt facere doloremque unde in reiciendis voluptates ut sint explicabo inventore officia tempore incidunt temporibus consectetur!</p>
+                        <p>O papel dos números na formação cidadã.</p>
                     </div>
 
                     <div className="container-links">
