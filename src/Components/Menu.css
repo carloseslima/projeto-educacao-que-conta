@@ -13,9 +13,10 @@
 
 .nav-links {
   display: flex;
-  gap: 1.5rem;
+  gap: 2px 15px;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-end;
+  /* background-color: red; */
 }
 
 .nav-links a {
@@ -24,10 +25,22 @@
   font-size: 1rem;
   transition: color 0.2s;
   font-family: "recoleta-alt-regular", sans-serif;
+  background-color: var(--cor-primaria-light);
+  border-radius: 5px;
+  padding: 0 2px;
 }
 
 .nav-links a:hover {
-  color: var(--cor-secundaria);
+  color: var(--cor-terciaria);
+}
+
+a.active{
+  background-color: var(--cor-primaria);
+  color: white
+}
+
+a.active:hover{
+  color: white;
 }
 
 /* Botão hambúrguer */
@@ -122,6 +135,8 @@
     padding: 10px;
     font-size: 1.2rem;
     text-align: right;
+    border-radius: 0;
+    background-color: white;
     
   }
 
@@ -130,6 +145,10 @@
     color: white;
   }
 
+
+  a.active{
+    background-color: var(--cor-primaria);
+  }
   /* Exibe o menu quando aberto */
   .nav-links.active {
     display: flex;

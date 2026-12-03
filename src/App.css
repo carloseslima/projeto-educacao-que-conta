@@ -50,11 +50,13 @@
     width: 200px;
     float: left;
     margin-right: 10px;
+    shape-margin: 15px; /* distância entre a borda da imagem e o texto */
 }
 .img-paragrafo-right {
     width: 200px;
     float: right;
     margin-left: 10px;
+    shape-margin: 15px; /* distância entre a borda da imagem e o texto */
 }
 
 

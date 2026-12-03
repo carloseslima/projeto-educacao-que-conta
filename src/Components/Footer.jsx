@@ -19,6 +19,24 @@ const Footer = () => {
                             <li><Link to="/o-que-veremos-por-aqui">O Que Veremos Por Aqui</Link></li>
                             <li><Link to="/democracia-e-cidadania">Democracia e Cidadania</Link></li>
                             <li><Link to="/juventude-engajamento-e-voto">Juventude, Engajamento e Voto</Link></li>
+                            <li><Link to="/porque-votar-importa">Por que Votar Importa?</Link></li>
+
+                            <li><Link to="/a-matematica-das-eleicoes">A Matemática Das Eleições</Link></li>
+                            <li><Link to="/as-pesquisas-e-as-eleicoes">As Pesquisas E As Eleições</Link></li>
+                            <li><Link to="/as-estatisticas-e-as-eleicoes">As Estatísticas E As Eleições</Link></li>
+                            <li><Link to="/sistema-de-eleicao-majoritaria">Sistema De Eleição Majoritária</Link></li>
+                            <li><Link to="/sistema-de-eleicao-proporcional">Sistema De Eleição Proporcional</Link></li>
+                            <li><Link to="/entendendo-o-quociente-eleitoral">Entendendo O Quociente Eleitoral</Link></li>
+                            <li><Link to="/entendendo-o-quociente-partidario">Entendendo O Quociente Partidário</Link></li>
+                            <li><Link to="/mulheres-voto-e-cidadania">Mulheres, Voto E Cidadania</Link></li>
+                            <li><Link to="/mulheres-no-poder">Mulheres No Poder!</Link></li>
+                            <li><Link to="/linha-do-tempo">Linha Do Tempo</Link></li>
+                            <li><Link to="/tecnologia-seguranca-e-inovacao">Tecnologia, Segurança E Inovação</Link></li>
+                            <li><Link to="/votando-com-a-urna-eletronica">Votando Com A Urna Eletrônica</Link></li>
+                            <li><Link to="/relembrando-conceitos-matematicos">Relembrando Conceitos Matemáticos</Link></li>
+                            <li><Link to="/ate-a-proxima-aventura">Até A Próxima Aventura</Link></li>
+
+
                         </ul>
                     </div>
 

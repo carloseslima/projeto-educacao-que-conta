@@ -1,5 +1,6 @@
 :root {
   --cor-primaria: #144a92;
+  --cor-primaria-light: #cfdef1;
   --cor-secundaria: #db1e1a;
   --cor-terciaria: #0e8b32;
   --cor-cinza1: #484848;
@@ -21,13 +22,12 @@
   font-family: "recoleta-alt-regular", serif;
 }
 body{
-  /* background-image: url('./bg.webp');
-   background-position: top center;  background-repeat: no-repeat;
-   background-size: 190%; */
+  /* background: url('./bg5.webp') center / 100% 100% no-repeat fixed; */
   
   background:
     url("/bg1.png") left top / 20% auto no-repeat fixed,
     url("/bg2.png") right top / 20% auto no-repeat fixed,
     url("/bg3.png") left bottom / 20% auto no-repeat fixed,
-    url("/bg4.png") right bottom / 20% auto no-repeat fixed;
+    url("/bg4.png") right bottom / 20% auto no-repeat fixed,
+    url("/bg6.webp") center center / 100% auto no-repeat fixed;
 }
