@@ -17,6 +17,8 @@ const Footer = () => {
                         <ul>
                             <li><Link to="/">Home</Link></li>
                             <li><Link to="/o-que-veremos-por-aqui">O Que Veremos Por Aqui</Link></li>
+                            <li><Link to="/democracia-e-cidadania">Democracia e Cidadania</Link></li>
+                            <li><Link to="/juventude-engajamento-e-voto">Juventude, Engajamento e Voto</Link></li>
                         </ul>
                     </div>
 
@@ -25,7 +27,6 @@ const Footer = () => {
                         <Link to="#"><img src="./ig.png" alt="" /></Link>
                         <Link to="#"><img src="./tw.png" alt="" /></Link>
                     </div>
-
                 </div>
 
 

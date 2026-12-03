@@ -1,4 +1,4 @@
-.container{
+.container {
     width: 80%;
     max-width: 900px;
     margin: 0 auto 20px auto;
@@ -7,51 +7,58 @@
     align-items: center;
 }
 
-.container-paragrafo{
+.container-paragrafo {
     display: flex;
-    gap: 20px;
+    
 }
 
-.title-pag{
+.title-pag {
     text-transform: uppercase;
     margin-top: 50px;
     text-shadow: 1px 1px 2px white;
     font-size: 32px;
     font-weight: bolder;
-    
+
 }
-.title-pag-1{
+
+.title-pag-1 {
     color: var(--cor-secundaria);
     font-family: "recoleta-alt-black", serif;
     font-size: 45px;
 }
-.title-pag-2{
+
+.title-pag-2 {
     color: var(--cor-primaria);
     font-family: "recoleta-alt-black", serif;
 }
-.title-pag-3{
+
+.title-pag-3 {
     color: var(--cor-terciaria);
     font-family: "recoleta-alt-black", serif;
     font-size: 45px;
 }
 
-.paragrafo{
+.paragrafo {
     color: var(--cor-primaria);
     text-align: justify;
     text-shadow: 1px 1px 2px white;
     font-size: 18px;
+    margin-bottom: 20px;
 }
 
-.img-paragrafo{
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    & img{
-        height: 300px;
-    }
+.img-paragrafo-left {
+    width: 200px;
+    float: left;
+    margin-right: 10px;
+}
+.img-paragrafo-right {
+    width: 200px;
+    float: right;
+    margin-left: 10px;
 }
 
-.subTitle-pag{
+
+.subTitle-pag {
     color: var(--cor-primaria);
     text-align: center;
     font-weight: bolder;
@@ -59,8 +66,11 @@
 }
 
 @media (max-width: 700px) {
-    .title-pag{
+    .title-pag {
         text-align: center;
     }
+    .img-paragrafo-left, .img-paragrafo-right {
+    width: 150px;
+}
 
 }
