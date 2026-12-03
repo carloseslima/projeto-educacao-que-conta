@@ -20,10 +20,21 @@ const Footer = () => {
                         </ul>
                     </div>
 
+                    <div className="container-rs">
+                        <Link to="#"><img src="./fb.png" alt="" /></Link>
+                        <Link to="#"><img src="./ig.png" alt="" /></Link>
+                        <Link to="#"><img src="./tw.png" alt="" /></Link>
+                    </div>
+
                 </div>
+
+
+
                 <div className="footer-2">
                     <p>&copy; 2026 Projeto Educação que Conta. Todos os direitos reservados.</p>
                 </div>
+
+
 
 
 

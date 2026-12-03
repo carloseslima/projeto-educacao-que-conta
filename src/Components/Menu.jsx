@@ -32,21 +32,18 @@ const Menu = () => {
                 {/* Lista de links */}
                 <nav className={`nav-links ${isOpen ? 'active' : ''}`}>
 
-                    <Link to="/" onClick={closeMenu}>
-                        Home
-                    </Link>
-
-                    <Link
-                        to="/o-que-veremos-por-aqui"
-                        onClick={closeMenu}
-                    >
-                        O que veremos por aqui
-                    </Link>
+                    <Link to="/" onClick={closeMenu}>Home</Link>
+                    <Link to="/o-que-veremos-por-aqui" onClick={closeMenu}
+                    >O que veremos por aqui</Link>
+                    <Link to="/democracia-e-cidadania" onClick={closeMenu}
+                    >Democracia e Cidadania</Link>
+                    <Link to="/juventude-engajamento-e-voto" onClick={closeMenu}
+                    >Juventude, Engajamento e Voto</Link>
 
                 </nav>
             </header>
 
-            
+
         </>
     );
 };

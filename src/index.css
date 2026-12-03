@@ -10,6 +10,11 @@
   src: url("/recoleta-alt-regular.otf") format("truetype");
 }
 
+@font-face {
+  font-family: "recoleta-alt-black";
+  src: url("/recoleta-alt-black.otf") format("truetype");
+}
+
 *{
   margin: 0;
   padding: 0;

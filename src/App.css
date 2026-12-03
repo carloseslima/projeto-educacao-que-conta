@@ -7,34 +7,55 @@
     align-items: center;
 }
 
+.container-paragrafo{
+    display: flex;
+    gap: 20px;
+}
+
 .title-pag{
     text-transform: uppercase;
     margin-top: 50px;
     text-shadow: 1px 1px 2px white;
     font-size: 32px;
-    font-weight: bold;
+    font-weight: bolder;
+    
 }
 .title-pag-1{
-    color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    font-family: "recoleta-alt-black", serif;
+    font-size: 45px;
 }
 .title-pag-2{
-    color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+    font-family: "recoleta-alt-black", serif;
 }
 .title-pag-3{
     color: var(--cor-terciaria);
+    font-family: "recoleta-alt-black", serif;
+    font-size: 45px;
 }
 
 .paragrafo{
     color: var(--cor-primaria);
     text-align: justify;
-    margin-top: 50px;
     text-shadow: 1px 1px 2px white;
     font-size: 18px;
+}
+
+.img-paragrafo{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    & img{
+        height: 300px;
+    }
 }
 
 .subTitle-pag{
     color: var(--cor-primaria);
     text-align: center;
+    font-weight: bolder;
+    font-family: "recoleta-alt-black", serif;
 }
 
 @media (max-width: 700px) {
