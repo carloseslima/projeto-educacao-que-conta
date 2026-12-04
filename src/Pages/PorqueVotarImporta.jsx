@@ -5,7 +5,7 @@ const PorqueVotarImporta = () => {
     return (
         <>
             <Header />
-            <div className="container container-paragrafo">
+            <div className="container">
                 <h1 className="title-pag"><span className="title-pag-1">Porque</span> <span className="title-pag-2">Votar</span> <span className="title-pag-3">Importa?</span></h1>
                 <h2 className="subTitle-pag">Votar não é apenas escolher candidatos: é participar das decisões que influenciam a vida de toda a sociedade.</h2>
                 <p className="paragrafo">O voto é uma das principais formas de participação da população na vida política. Por meio dele, os cidadãos escolhem seus representantes e ajudam a definir os caminhos que o país, o estado e o município seguirão.</p>

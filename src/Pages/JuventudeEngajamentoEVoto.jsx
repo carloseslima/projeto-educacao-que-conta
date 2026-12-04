@@ -5,7 +5,7 @@ const JuventudeEngajamentoEVoto = () => {
     return (
         <>
             <Header />
-            <div className="container container-paragrafo">
+            <div className="container">
                 <h1 className="title-pag"><span className="title-pag-1">Juventude,</span> <span className="title-pag-2">Engajamento</span> <span className="title-pag-3">e Voto</span></h1>
                 <h2 className="subTitle-pag">O voto é uma das principais formas de exercer a cidadania e participar da democracia.</h2>
                 <p className="paragrafo">Por meio dele, cada cidadão escolhe seus representantes e contribui para decisões que influenciam a sociedade. Para os jovens, votar é uma oportunidade de participar da vida pública, desenvolver consciência sobre seu papel social e contribuir para o futuro do país.</p>

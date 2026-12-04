@@ -9,6 +9,7 @@
   align-items: center;
   position: relative;
   width: 100%;
+  /* background-color: yellow; */
 }
 
 .nav-links {
@@ -16,7 +17,7 @@
   gap: 2px 15px;
   flex-wrap: wrap;
   justify-content: flex-end;
-  /* background-color: red; */
+  /* background-color: purple; */
 }
 
 .nav-links a {

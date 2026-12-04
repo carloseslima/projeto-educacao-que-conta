@@ -5,7 +5,7 @@ const MulheresVotoECidadania = () => {
     return (
         <>
             <Header />
-            <div className="contaner"></div>
+            <div className="container"></div>
             <Footer />
         </>
     );
