@@ -7,9 +7,9 @@ const Footer = () => {
             <div className="footer">
                 <div className="footer-1">
                     <div className="container-logo">
-                        <h2>Projeto</h2>
-                        <img src="./educacao-que-conta.webp" alt="Logo" />
-                        <p>O papel dos números na formação cidadã.</p>
+                        {/* <h2>Projeto</h2> */}
+                        <img src="./logo-transparente.webp" alt="Logo" />
+                        {/* <p>O papel dos números na formação cidadã.</p> */}
                     </div>
 
                     <div className="container-links">
@@ -41,9 +41,10 @@ const Footer = () => {
                     </div>
 
                     <div className="container-rs">
-                        <Link to="#"><img src="./fb.png" alt="" /></Link>
-                        <Link to="#"><img src="./ig.png" alt="" /></Link>
-                        <Link to="#"><img src="./tw.png" alt="" /></Link>
+                        <Link to="https://youtube.com/@educacaoqueconta?si=BHaA036dqOfHYVZG" target='_blank'><img src="./yt.webp" alt="" /></Link>
+                        {/* <Link to="#" target='_blank'><img src="./fb.png" alt="" /></Link> */}
+                        <Link to="https://www.instagram.com/educacaoqueconta?gwpx=NWFidHcwMm41Mmp4" target='_blank'><img src="./ig.png" alt="" /></Link>
+                        {/* <Link to="#" target='_blank'><img src="./tw.png" alt="" /></Link> */}
                     </div>
                 </div>
 

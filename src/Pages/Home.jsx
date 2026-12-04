@@ -9,9 +9,9 @@ const Home = () => {
             <Header />
             <div className="container">
                 <div className="logo-projeto">
-                    <h2>PROJETO</h2>
-                    <img src="./educacao-que-conta.webp" alt="" />
-                    <h3>O papel dos números na formação cidadã.</h3>
+                    {/* <h2>PROJETO</h2> */}
+                    <img src="./logo-transparente.webp" alt="" />
+                    {/* <h3>O papel dos números na formação cidadã.</h3> */}
                 </div>
                 
                 <div className="meninas-home">
