@@ -14,7 +14,7 @@
 
 .nav-links {
   display: flex;
-  gap: 2px 15px;
+  gap: 5px 15px;
   flex-wrap: wrap;
   justify-content: flex-end;
   /* background-color: purple; */
@@ -27,12 +27,13 @@
   transition: color 0.2s;
   font-family: "recoleta-alt-regular", sans-serif;
   background-color: var(--cor-primaria-light);
-  border-radius: 5px;
-  padding: 0 2px;
+  border-radius: 20px;
+  padding: 0 5px;
 }
 
 .nav-links a:hover {
-  color: var(--cor-terciaria);
+  color: white;
+  background-color: var(--cor-primaria);
 }
 
 a.active{

@@ -18,15 +18,22 @@ const EntendendoOQuocientePartidario = () => {
                 </div>
                 <img className="img-quociente" src="./exemplo-partido-a.webp" alt="" />
                 <img className="img-quociente" src="./reforcando-conhecimento.webp" alt="" />
-                <ul>
-                    <li className="paragrafo"><span className="strong">Partido político:</span> organização de pessoas com ideias e propostas políticas que participa das eleições e da vida política do país</li>
 
-                    <li className="paragrafo"><span className="strong">Coligação:</span> união temporária entre partidos para disputar uma eleição. É permitida nas eleições majoritárias. (prefeito, governador, senador e presidente)</li>
-                    <img className="img-paragrafo-right" src="./bea6.webp" alt="" style={{ shapeOutside: `url('./bea6.webp')` }} />
-                    <li className="paragrafo"><span className="strong">Federação partidária:</span>  união de partidos por, no mínimo, 4 anos, que partidos por, no mínimo, 4 anos, que passam a atuar juntos nas eleições e na política.</li>
+                <div>
                     
+                    
+                    <ul>
+                        <li className="paragrafo"><span className="strong">Partido político:</span> organização de pessoas com ideias e propostas políticas que participa das eleições e da vida política do país</li>
+                        
 
-                </ul>
+                        <li className="paragrafo"><span className="strong">Coligação:</span> união temporária entre partidos para disputar uma eleição. É permitida nas eleições majoritárias. (prefeito, governador, senador e presidente)</li>
+
+                        <img className="img-paragrafo-right-large" src="./bea6.webp" alt="" style={{ shapeOutside: `url('./bea6.webp')` }} />
+
+                        <li className="paragrafo"><span className="strong">Federação partidária:</span>  união de partidos por, no mínimo, 4 anos, que partidos por, no mínimo, 4 anos, que passam a atuar juntos nas eleições e na política.</li>
+                    </ul>
+                    
+                </div>
             </div>
             <Footer />
         </>

@@ -8,7 +8,9 @@ const DemocraciaECidadania = () => {
             <div className="container">
                 <h1 className="title-pag"><span className="title-pag-1">Democracia</span> <span className="title-pag-2">e</span> <span className="title-pag-3">Cidadania</span></h1>
                 <h2 className="subTitle-pag">Entender o processo eleitoral e a matemática envolvida nele é o primeiro passo para compreender melhor as escolhas e exercer a cidadania com consciência.</h2>
+                
                 <p className="paragrafo">O processo eleitoral brasileiro é organizado, regulado e fiscalizado por diferentes instituições, que atuam desde o planejamento das eleições até a apuração dos votos. O Tribunal Superior Eleitoral (TSE) coordena as eleições em âmbito nacional, enquanto os Tribunais Regionais Eleitorais (TREs) atuam nos estados e os juízes e promotores eleitorais acompanham o processo nos municípios e zonas eleitorais. O Congresso Nacional estabelece as leis eleitorais, e o Ministério Público Eleitoral fiscaliza o cumprimento dessas normas e pode atuar contra irregularidades. Além disso, os partidos políticos, candidatos e a sociedade participam da fiscalização, garantindo maior transparência, segurança e legitimidade ao processo eleitoral, desde o registro das candidaturas até a votação, apuração e diplomação dos eleitos.</p>
+                
                 <div>
                     <img className="img-paragrafo-left" src="./bea2.webp" alt="" style={{shapeOutside: `url('./bea2.webp')`}}/>
                     <p className="paragrafo">As eleições devem garantir  <span className="strong">visibilidade</span> a diferentes grupos da sociedade, ampliando sua presença e participação nos espaçosde decisão política. Isso contribui para que diferentes realidades, necessidades e perspectivas sejam representadas.</p>

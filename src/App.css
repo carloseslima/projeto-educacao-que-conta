@@ -60,6 +60,14 @@
     /* distância entre a borda da imagem e o texto */
 }
 
+.img-paragrafo-right-large {
+    width: 400px;
+    float: right;
+    margin-left: 10px;
+    shape-margin: 15px;
+    /* distância entre a borda da imagem e o texto */
+}
+
 
 .subTitle-pag {
     color: var(--cor-primaria);
@@ -104,10 +112,16 @@
         width: 150px;
     }
 
-    .qp{
+    .img-paragrafo-right-large {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .qp {
         flex-direction: column;
         align-items: center;
-        & img{
+
+        & img {
             width: 80%;
         }
     }
