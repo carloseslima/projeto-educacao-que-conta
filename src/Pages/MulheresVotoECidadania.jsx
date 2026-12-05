@@ -9,7 +9,8 @@ const MulheresVotoECidadania = () => {
                 <h1 className="title-pag">
                     <span className="title-pag-1">mulheres, </span>
                     <span className="title-pag-2">voto </span>
-                    <span className="title-pag-3">e cidadania</span></h1>
+                    <span className="title-pag-3">e cidadania</span>
+                </h1>
                 <h2 className="subTitle-pag">Você sabia que as mulheres nem sempre tiveram o direito de votar no Brasil?</h2>
                 <h3 className="subTitle-pag2">VOTO FEMININO</h3>
 

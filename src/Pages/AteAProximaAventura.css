@@ -1,0 +1,57 @@
+.paragrafo-ateaproxima {
+    color: var(--cor-primaria);
+    font-size: 20px;
+    font-family: "recoleta-alt-black";
+    text-align: justify;
+    margin: 10px 0;
+}
+
+#navbar{
+    z-index: 1;
+}
+
+.links-redes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 20px;
+    margin: 20px 0;
+    z-index: 2;
+    
+
+    & a {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        filter: grayscale(100%);
+        
+        
+        transition: 0.3s;
+    
+        & img {
+            width: 90%;
+        }
+    }
+}
+
+.links-redes a:hover {
+    filter: grayscale(0);
+    opacity: 1;
+}
+
+@media (max-width: 700px) {
+    .links-redes {
+        flex-direction: column;
+
+        & a {
+            width: 100%;
+
+            & img {
+                width: 75%;
+            }
+        }
+    }
+
+}

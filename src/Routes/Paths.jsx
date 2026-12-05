@@ -19,11 +19,14 @@ import TecnologiaSegurancaEInovacao from "../Pages/TecnologiaSegurancaEInovacao"
 import VotandoComAUrnaEletronica from "../Pages/VotandoComAUrnaEletronica";
 import RelembrandoConceitosMatematicos from "../Pages/RelembrandoConceitosMatematicos";
 import AteAProximaAventura from "../Pages/AteAProximaAventura";
+import ScrollToTop from "../Components/ScrollToTop";
+import NossasReferencias from "../Pages/NossasReferencias";
 
 
 const Paths = () => {
     return (
         <BrowserRouter>
+            <ScrollToTop />
             <Routes>
                 <Route path='/' element={<Home />} />
                 <Route path='/o-que-veremos-por-aqui' element={<OQueVeremosPorAqui />} />
@@ -45,6 +48,7 @@ const Paths = () => {
                 <Route path='votando-com-a-urna-eletronica' element={<VotandoComAUrnaEletronica />} />
                 <Route path='relembrando-conceitos-matematicos' element={<RelembrandoConceitosMatematicos />} />
                 <Route path='ate-a-proxima-aventura' element={<AteAProximaAventura />} />
+                <Route path='nossas-referencias' element={<NossasReferencias />} />
 
 
 

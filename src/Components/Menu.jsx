@@ -16,7 +16,7 @@ const Menu = () => {
 
     return (
         <>
-            <div className="navbar">
+            <div id="navbar" className="navbar">
 
                 {/* Botão Hambúrguer */}
                 <button
@@ -51,6 +51,7 @@ const Menu = () => {
                     <NavLink to="/votando-com-a-urna-eletronica" onClick={closeMenu}>Votando Com A Urna Eletrônica</NavLink>
                     <NavLink to="/relembrando-conceitos-matematicos" onClick={closeMenu}>Relembrando Conceitos Matemáticos</NavLink>
                     <NavLink to="/ate-a-proxima-aventura" onClick={closeMenu}>Até A Próxima Aventura</NavLink>
+                    <NavLink to="/nossas-referencias" onClick={closeMenu}>Referências</NavLink>
 
                 </nav>
             </div>

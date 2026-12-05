@@ -36,6 +36,7 @@ const Footer = () => {
                             <li><Link to="/votando-com-a-urna-eletronica">Votando Com A Urna Eletrônica</Link></li>
                             <li><Link to="/relembrando-conceitos-matematicos">Relembrando Conceitos Matemáticos</Link></li>
                             <li><Link to="/ate-a-proxima-aventura">Até A Próxima Aventura</Link></li>
+                            <li><Link to="/nossas-referencias">Nossas Referências</Link></li>
 
 
                         </ul>

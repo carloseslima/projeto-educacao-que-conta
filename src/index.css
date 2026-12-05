@@ -24,6 +24,7 @@
 body{
   /* background: url('./bg5.webp') center / 100% 100% no-repeat fixed; */
   
+  
   background:
     url("/bg1.png") left top / 20% auto no-repeat fixed,
     url("/bg2.png") right top / 20% auto no-repeat fixed,

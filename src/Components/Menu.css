@@ -12,11 +12,15 @@
   /* background-color: yellow; */
 }
 
+
+
 .nav-links {
   display: flex;
   gap: 5px 15px;
   flex-wrap: wrap;
   justify-content: flex-end;
+  
+  
   /* background-color: purple; */
 }
 
@@ -24,7 +28,6 @@
   color: var(--cor-primaria);
   text-decoration: none;
   font-size: 1rem;
-  transition: color 0.2s;
   font-family: "recoleta-alt-regular", sans-serif;
   background-color: var(--cor-primaria-light);
   border-radius: 20px;
@@ -97,7 +100,6 @@ a.active:hover{
 /* Botão hambúrguer */
 .menu-toggle {
   position: relative;
-  z-index: 10000;
 }
 
 /* Menu acima do overlay */
@@ -130,7 +132,6 @@ a.active:hover{
     max-width: calc(100vw - 30px);
     box-shadow: 1px 1px 4px #0000004b;
     border-radius: 10px;
-    overflow: hidden;
   }
 
   .nav-links a {
@@ -141,6 +142,8 @@ a.active:hover{
     background-color: white;
     
   }
+
+  
 
   .nav-links a:hover {
     background-color: var(--cor-terciaria);
