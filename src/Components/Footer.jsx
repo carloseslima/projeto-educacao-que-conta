@@ -8,12 +8,13 @@ const Footer = () => {
                 <div className="footer-1">
                     <div className="container-logo">
                         {/* <h2>Projeto</h2> */}
-                        <img src="./logo-transparente.webp" alt="Logo" />
+                        <Link to="/"><img src="./logo-transparente.webp" alt="Logo" /></Link>
+
                         {/* <p>O papel dos números na formação cidadã.</p> */}
                     </div>
 
                     <div className="container-links">
-                        <h3>Menu Rápido</h3>
+                        <h3>Menu Rápido:</h3>
                         <ul>
                             <li><Link to="/">Home</Link></li>
                             <li><Link to="/o-que-veremos-por-aqui">O Que Veremos Por Aqui</Link></li>
@@ -41,10 +42,13 @@ const Footer = () => {
                     </div>
 
                     <div className="container-rs">
-                        <Link to="https://youtube.com/@educacaoqueconta?si=BHaA036dqOfHYVZG" target='_blank'><img src="./yt.webp" alt="" /></Link>
-                        {/* <Link to="#" target='_blank'><img src="./fb.png" alt="" /></Link> */}
-                        <Link to="https://www.instagram.com/educacaoqueconta?gwpx=NWFidHcwMm41Mmp4" target='_blank'><img src="./ig.png" alt="" /></Link>
-                        {/* <Link to="#" target='_blank'><img src="./tw.png" alt="" /></Link> */}
+                        <h3>Nossas Redes:</h3>
+                        <div>
+                            <Link to="https://youtube.com/@educacaoqueconta?si=BHaA036dqOfHYVZG" target='_blank'><img src="./yt.webp" alt="" /></Link>
+                            {/* <Link to="#" target='_blank'><img src="./fb.png" alt="" /></Link> */}
+                            <Link to="https://www.instagram.com/educacaoqueconta?gwpx=NWFidHcwMm41Mmp4" target='_blank'><img src="./ig.webp" alt="" /></Link>
+                            {/* <Link to="#" target='_blank'><img src="./tw.png" alt="" /></Link> */}
+                        </div>
                     </div>
                 </div>
 

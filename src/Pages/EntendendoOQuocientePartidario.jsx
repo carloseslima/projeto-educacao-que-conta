@@ -30,7 +30,7 @@ const EntendendoOQuocientePartidario = () => {
 
                         <img className="img-paragrafo-right-large" src="./bea6.webp" alt="" style={{ shapeOutside: `url('./bea6.webp')` }} />
 
-                        <li className="paragrafo"><span className="strong">Federação partidária:</span>  união de partidos por, no mínimo, 4 anos, que partidos por, no mínimo, 4 anos, que passam a atuar juntos nas eleições e na política.</li>
+                        <li className="paragrafo"><span className="strong">Federação partidária:</span>  união de partidos por, no mínimo, 4 anos, que passam a atuar juntos nas eleições e na política.</li>
                     </ul>
                     
                 </div>
