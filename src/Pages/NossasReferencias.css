@@ -9,3 +9,11 @@
         width: 80%;
     }
 }
+
+.img-ref{
+    display: flex;
+    width: 100%;
+    & img{
+        width: 100%;
+    }
+}
