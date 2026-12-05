@@ -40,6 +40,7 @@ const NossasReferencias = () => {
 
                 <div className="img-ref">
                     <img src="./img-referncias.webp" alt="" />
+                    <a href="https://drive.google.com/drive/folders/1EwssJ88pDA2VSAfTuVfHqli-LYjNhxVL?usp=drive_link" className="area-clicavel-img-ref" title="Download Gratuito" target="_blank"></a>
                 </div>
 
             </div>

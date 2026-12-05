@@ -1,19 +1,33 @@
-.logo-ref{
+.logo-ref {
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
     border-top: 1px solid #00000036;
     margin-top: 20px;
-    & img{
+
+    & img {
         width: 80%;
     }
 }
 
-.img-ref{
-    display: flex;
-    width: 100%;
-    & img{
+.img-ref {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+
+    & img {
+        display: block;
         width: 100%;
+        height: auto;
+    }
+
+    & .area-clicavel-img-ref {
+        position: absolute;
+        top: 61%;
+        left: 38%;
+        width: 23%;
+        height: 29%;
+
     }
 }

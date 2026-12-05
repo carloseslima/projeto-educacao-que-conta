@@ -12,16 +12,13 @@
   /* background-color: yellow; */
 }
 
-
-
 .nav-links {
   display: flex;
   gap: 5px 15px;
   flex-wrap: wrap;
   justify-content: flex-end;
-  
-  
-  /* background-color: purple; */
+  border-radius: 10px;
+  overflow: hidden;
 }
 
 .nav-links a {
