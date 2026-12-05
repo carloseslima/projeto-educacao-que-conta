@@ -45,9 +45,9 @@ const Footer = () => {
                     <div className="container-rs">
                         <h3>Nossas Redes:</h3>
                         <div>
-                            <Link to="https://youtube.com/@educacaoqueconta?si=BHaA036dqOfHYVZG" target='_blank'><img src="./yt.webp" alt="" /></Link>
+                            <Link to="https://youtube.com/@educacaoqueconta?si=BHaA036dqOfHYVZG" target='_blank' title="Youtube"><img src="./yt.webp" alt="" /></Link>
                             {/* <Link to="#" target='_blank'><img src="./fb.png" alt="" /></Link> */}
-                            <Link to="https://www.instagram.com/educacaoqueconta?gwpx=NWFidHcwMm41Mmp4" target='_blank'><img src="./ig.webp" alt="" /></Link>
+                            <Link to="https://www.instagram.com/educacaoqueconta?gwpx=NWFidHcwMm41Mmp4" target='_blank' title="Instagram"><img src="./ig.webp" alt="" /></Link>
                             {/* <Link to="#" target='_blank'><img src="./tw.png" alt="" /></Link> */}
                         </div>
                     </div>

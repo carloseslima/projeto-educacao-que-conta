@@ -1,9 +1,12 @@
 .footer {
-    background-color: #000;
+    background-color: rgba(255, 255, 255, 0.564);
+    backdrop-filter: blur(20px);
+    box-shadow: 1px 1px 100px var(--cor-primaria-medium);
     color: #fff;
     display: flex;
     flex-direction: column;
     padding: 20px 0;
+    border-top: 10px solid var(--cor-primaria);
 }
 
 .footer-1 {
@@ -37,24 +40,29 @@
     align-items: center;
     gap: 10px;
     & h3{
-        
+        color: var(--cor-primaria);
     }
 
     & ul {
         list-style: none;
         display: flex;
         flex-direction: column;
+        gap: 5px;
     }
 
     & a {
         text-decoration: none;
-        color: #fff;
+        color: var(--cor-primaria);
+        background-color: var(--cor-primaria-light);
+        border-radius: 20px;
+  padding: 0 5px;
 
 
     }
 
     & a:hover {
-        color: #ffffff7c
+        color: white;
+  background-color: var(--cor-primaria);
     }
 }
 
@@ -63,9 +71,22 @@
     flex-direction: column;
     align-items: center;
     gap: 10px;
+    color: var(--cor-primaria);
     & div{
         display: flex;
         gap: 10px;
+        & a{
+            background-color: var(--cor-primaria);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        width: 50px;
+        height: 50px;
+        }
+        & a:hover{
+            opacity: 0.5;
+        }
     }
 
     & img {
@@ -73,20 +94,21 @@
         
     }
 
-    & img:hover {
-        filter: brightness(0.8);
-    }
+    
 }
 
 .footer-2 {
     display: flex;
     justify-content: center;
     font-size: 12px;
-    border-top: 1px solid #ffffff3b;
+    border-top: 1px solid var(--cor-primaria);
     margin: 10px auto 0 auto;
     padding-top: 20px;
     width: 80%;
     text-align: center;
+    & p{
+        color: var(--cor-primaria);
+    }
 }
 
 @media (max-width: 700px) {
@@ -111,13 +133,5 @@
 
     }
 
-    .container-rs div a{
-        background-color: var(--cor-terciaria);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 10px;
-        width: 50px;
-        height: 50px;
-    }
+    
 }
