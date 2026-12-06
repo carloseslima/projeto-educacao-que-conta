@@ -21,12 +21,14 @@ import RelembrandoConceitosMatematicos from "../Pages/RelembrandoConceitosMatema
 import AteAProximaAventura from "../Pages/AteAProximaAventura";
 import ScrollToTop from "../Components/ScrollToTop";
 import NossasReferencias from "../Pages/NossasReferencias";
+import VoltarAoTopo from "../Components/VoltarAoTopo";
 
 
 const Paths = () => {
     return (
         <BrowserRouter>
             <ScrollToTop />
+            <VoltarAoTopo />
             <Routes>
                 <Route path='/' element={<Home />} />
                 <Route path='/o-que-veremos-por-aqui' element={<OQueVeremosPorAqui />} />
