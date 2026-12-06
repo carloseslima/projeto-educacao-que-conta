@@ -9,6 +9,7 @@
   align-items: center;
   position: relative;
   width: 100%;
+  
   /* background-color: yellow; */
 }
 
@@ -38,7 +39,7 @@
 
 a.active{
   background-color: var(--cor-primaria);
-  color: white
+  color: white;
 }
 
 a.active:hover{

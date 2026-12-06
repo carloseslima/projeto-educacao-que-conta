@@ -7,6 +7,7 @@ const Footer = () => {
             <div className="footer">
                 <div className="footer-1">
                     <div className="container-logo">
+                        <h3>Projeto:</h3>
                         {/* <h2>Projeto</h2> */}
                         <Link to="/"><img src="./logo-transparente.webp" alt="Logo" /></Link>
 
@@ -44,7 +45,7 @@ const Footer = () => {
 
                     <div className="container-rs">
                         <h3>Nossas Redes:</h3>
-                        <div>
+                        <div className='container-icons'>
                             <Link to="https://youtube.com/@educacaoqueconta?si=BHaA036dqOfHYVZG" target='_blank' title="Youtube"><img src="./yt.webp" alt="" /></Link>
                             {/* <Link to="#" target='_blank'><img src="./fb.png" alt="" /></Link> */}
                             <Link to="https://www.instagram.com/educacaoqueconta?gwpx=NWFidHcwMm41Mmp4" target='_blank' title="Instagram"><img src="./ig.webp" alt="" /></Link>
