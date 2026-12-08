@@ -4,12 +4,14 @@ import './Header.css';
 
 const Header = () => {
     return (
-        <header className="header">
-            <Logo />
-            <Menu />
-        </header>
-        
+        <div className="container-header">
+            <header className="header">
+                <Logo />
+                <Menu />
+            </header >
+        </div>
+
     );
 }
- 
+
 export default Header;
