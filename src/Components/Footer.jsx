@@ -1,7 +1,10 @@
 import './Footer.css';
 import { NavLink, Link } from 'react-router-dom';
 
+const anoAtual = new Date().getFullYear();
+
 const Footer = () => {
+
     return (
         <>
             <div className="footer">
@@ -57,7 +60,7 @@ const Footer = () => {
 
 
                 <div className="footer-2">
-                    <p>&copy; 2026 Projeto Educação que Conta. <br></br>Todos os direitos reservados.</p>
+                    <p>&copy; {anoAtual} Projeto Educação que Conta. <br></br>Todos os direitos reservados.</p>
                 </div>
 
 
